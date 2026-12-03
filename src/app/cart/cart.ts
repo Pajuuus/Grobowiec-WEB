@@ -15,4 +15,27 @@ export class Cart {
   private supabaseService = inject(SupabaseService);
 
   tempId = 0;
+
+  get_product = (id: number) => this.supabaseService.products().find(x => x.id == id);
+
+  get_products() {
+    var occurances: any[] = [];
+
+    this.user.cart().forEach(id => {
+        const idx = occurances.findIndex(x => x.id == id);
+      
+      if (idx != -1) {
+        occurances[idx].count += 1;
+      } else {
+        occurances.push({ id: id, count: 1 });
+      }
+    });
+    
+    return occurances;
+  }
+
+  open_viewer(id: number) {
+    this.daneService.selected_product.set(id);
+    this.daneService.search_prompt.set("product")
+  }
 }

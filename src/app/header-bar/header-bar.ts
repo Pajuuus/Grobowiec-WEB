@@ -43,7 +43,7 @@ export class HeaderBar {
     this.search("sale-list")
   }
 
-  wyjeb() {
+  alet() {
     alert('Something went wong');
   }
 }

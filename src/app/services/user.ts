@@ -29,10 +29,11 @@ export class User {
     }
 
     const cart = localStorage.getItem("cart");
+    const cart_value = localStorage.getItem("cart_value");
 
     if (cart) {
       this.cart.set(JSON.parse(cart));
-      this.PriceOfProductsAdd()
+      this.priceOfCart.set(Number(cart_value));
     }
   }
 
@@ -51,15 +52,22 @@ export class User {
 
   AddProduct(x: number) {
     this.cart.update(y => [...y, x]);
-    this.PriceOfProductsAdd();
+    this.PriceOfProducts();
 
     localStorage.setItem("cart", JSON.stringify(this.cart()));
+    localStorage.setItem("cart_value", this.priceOfCart().toFixed(2));
   }
 
-  PriceOfProductsAdd() {
-    if (!this.supabaseService.loading) {
-      return;
-    }
+  RemoveProduct(x: number) {
+    this.cart.update(y => y.filter(v => v != x));
+    this.PriceOfProducts();
+
+    localStorage.setItem("cart", JSON.stringify(this.cart()));
+    localStorage.setItem("cart_value", this.priceOfCart().toFixed(2));
+  }
+
+  PriceOfProducts() {
+    this.priceOfCart.set(0);
 
     for (var id of this.cart()) {
       const prod = this.supabaseService.products().find(x => x.id == id);

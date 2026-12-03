@@ -1,15 +1,21 @@
 <main>
   <aside>
-    @for (productId of user.cart(); track productId) {
-      @for (product of supabaseService.products(); track product.id) {
-        @if (product.id == productId){
-          <div>{{product.name}}</div>
-        }
-      }
+    @for (prod of get_products(); track prod) {
+      <div id="product">
+        <img [src]="get_product(prod.id).image" (click)="open_viewer(prod.id)">
+        <div id="desc">
+          <p> {{ get_product(prod.id).name }}</p>
+          <p>{{ prod.count }}x {{ get_product(prod.id).price }} zł</p>
+        </div>
+        <button (click)="user.RemoveProduct(prod.id)">X</button>
+      </div>
+    } @empty {
+      <p id="empt">KILL YOURSEFLF</p>
     }
   </aside>
   <article>
-
-    <p>{{ user.priceOfCart().toFixed(2) }}</p>
+    @if (get_products().length != 0) {
+      <p>{{ user.priceOfCart().toFixed(2) }} zł</p>
+    }
   </article>
 </main>

@@ -1,0 +1,36 @@
+main {
+  display: flex;
+  justify-content: center;
+  text-align: center;
+  background-color: #704214;
+  padding: 10px;
+}
+
+img {
+    width: 108px;
+    height: 108px;
+    padding: 1px;
+    border-radius: 10px;
+}
+
+#product {
+    background-color: #f2e3a6;
+    display: flex;
+    align-content: left;
+    align-items: center;
+    width: 500px;
+    height: 110px;
+    border-radius: 10px;
+    margin: 5px;
+}
+
+#desc {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+#empt {
+    color: #f2e3a6;
+}
