@@ -6,9 +6,8 @@ main {
   padding: 10px;
 }
 
-img {
-    width: 108px;
-    height: 108px;
+.prod_img {
+    width: 20%;
     padding: 1px;
     border-radius: 10px;
 }
@@ -16,10 +15,9 @@ img {
 #product {
     background-color: #f2e3a6;
     display: flex;
-    align-content: left;
+    justify-content: space-between;
     align-items: center;
-    width: 500px;
-    height: 110px;
+    width: 50%;
     border-radius: 10px;
     margin: 5px;
 }
@@ -33,4 +31,23 @@ img {
 
 #empt {
     color: #f2e3a6;
+}
+
+#button {
+    transform: rotate(-2deg);
+    content: url('/images/light-theme/x_brazowy.png');
+}
+
+aside {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+button {
+    width: 100%;
+    border-radius: 10px;
+    background-color: #f2e3a6;
+    color: #704214;
+    font-size: 50px;
 }

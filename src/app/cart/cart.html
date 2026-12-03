@@ -2,20 +2,21 @@
   <aside>
     @for (prod of get_products(); track prod) {
       <div id="product">
-        <img [src]="get_product(prod.id).image" (click)="open_viewer(prod.id)">
+        <img class="prod_img" [src]="get_product(prod.id).image" (click)="open_viewer(prod.id)">
         <div id="desc">
           <p> {{ get_product(prod.id).name }}</p>
           <p>{{ prod.count }}x {{ get_product(prod.id).price }} zł</p>
         </div>
-        <button (click)="user.RemoveProduct(prod.id)">X</button>
+        <img id="button" (click)="user.RemoveProduct(prod.id)">
       </div>
     } @empty {
-      <p id="empt">KILL YOURSEFLF</p>
+      <p id="empt">Cart is empt</p>
     }
   </aside>
   <article>
     @if (get_products().length != 0) {
-      <p>{{ user.priceOfCart().toFixed(2) }} zł</p>
+      <p id="empt">{{ user.priceOfCart().toFixed(2) }} zł</p>
+      <button (click)="alet()">BUY</button>
     }
   </article>
 </main>

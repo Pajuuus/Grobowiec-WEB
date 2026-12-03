@@ -38,4 +38,8 @@ export class Cart {
     this.daneService.selected_product.set(id);
     this.daneService.search_prompt.set("product")
   }
+
+  alet() {
+    alert("Someting went wong");
+  }
 }
