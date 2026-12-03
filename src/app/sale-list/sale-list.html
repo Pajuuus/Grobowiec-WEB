@@ -4,9 +4,11 @@
         <h1 id="p">{{ selected().name }}</h1>
     </div>
 
-    <div id="div">
+    <h2 id="h2">{{ selected().description }}</h2>
+
+    <div id="div" class="bg">
         @for (prod of selected().products; track prod) {
-            <div id="div" (click)="clicked(prod)">
+            <div id="div" class="fg" (click)="clicked(prod)">
                 <img class="img" [src]="product(prod).image">
                 <p>{{ product(prod).name }}</p>
                 <p><s>{{ product(prod).price }} zł</s><b> {{ (product(prod).price * selected().how_much).toFixed(2) }} zł</b></p>

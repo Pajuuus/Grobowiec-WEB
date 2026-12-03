@@ -29,8 +29,16 @@ main {
     align-items: center;
 }
 
-#empt {
-    color: #f2e3a6;
+#filler {
+  height:69vh;
+  color: #f2e3a6;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#filler2 {
+  height:60vh;
 }
 
 #button {

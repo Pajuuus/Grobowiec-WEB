@@ -54,6 +54,8 @@ export class User {
     this.cart.update(y => [...y, x]);
     this.PriceOfProducts();
 
+    alert("Added product to cart!");
+
     localStorage.setItem("cart", JSON.stringify(this.cart()));
     localStorage.setItem("cart_value", this.priceOfCart().toFixed(2));
   }

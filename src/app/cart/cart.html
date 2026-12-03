@@ -10,7 +10,13 @@
         <img id="button" (click)="user.RemoveProduct(prod.id)">
       </div>
     } @empty {
-      <p id="empt">Cart is empt</p>
+      <div id="filler">
+        <h1>Cart is empt</h1>
+      </div>
+    }
+
+    @if (get_products().length != 0) {
+      <div id="filler2"></div>
     }
   </aside>
   <article>

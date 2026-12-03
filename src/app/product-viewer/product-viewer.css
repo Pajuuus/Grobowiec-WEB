@@ -1,5 +1,9 @@
+* {
+  color: #f2e3a6;
+  background-color: #704214;
+}
+
 #one {
-  margin: 10px;
   display: flex;
   justify-content: space-evenly;
   align-items: center;
@@ -26,6 +30,8 @@
 }
 
 button {
-    border: solid black 2px;
+    border: solid #f2e3a6 2px;
     border-radius: 10px;
+    background: #f2e3a6;
+    color: #704214;
 }

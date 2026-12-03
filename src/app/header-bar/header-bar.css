@@ -27,7 +27,7 @@ img {
     content: url("/images/light-theme/user_bezowy.png");
 }
 .user.active .regist {
-    filter: brightness(275%) hue-rotate(-10deg);
+    content: url("/images/light-theme/zarejestruj_bezowy.png");
 }
 
 * {
@@ -189,153 +189,164 @@ p:hover {
       display: flex;
       flex-wrap: wrap;
     }
+}
 
+@media screen and (max-width: 525px) {
+  .categoryChangeButtons {
+      width: 140px;
+  }
+}
+
+@media screen and (max-width: 450px) {
+  nav {
+    order: 2;
+  }
+  .categoryChangeButtons {
+    width: 125px;
+  }
+  #logo {
+    width: 40%;
+  }
+  form {
+    width: 60%;
+  }
+  #buildButton {
+    width: 70%;
+    height: 40px;
+  }
+  #usefullButtons {
+    margin: 0px;
+    flex-direction: row;
+    justify-content: space-around;
+    height: 50px;
+    width: 30%;
+  }
+  #bottom p {
+    width: 33%;
   }
 
-  @media screen and (max-width: 525px) {
-    .categoryChangeButtons {
-        width: 140px;
-    }
+}
+
+@media screen and (max-width: 400px) {
+  #usefullButtons {
+    width: 35%;
   }
-
-  @media screen and (max-width: 450px) {
-    nav {
-      order: 2;
-    }
-    .categoryChangeButtons {
-      width: 125px;
-    }
-    #logo {
-      width: 40%;
-    }
-    form {
-      width: 60%;
-    }
-    #buildButton {
-      width: 70%;
-      height: 40px;
-    }
-    #usefullButtons {
-      margin: 0px;
-      flex-direction: row;
-      justify-content: space-around;
-      height: 50px;
-      width: 30%;
-    }
-    #bottom p {
-      width: 33%;
-    }
-
+  #buildButton {
+    width: 65%;
   }
-
-  @media screen and (max-width: 400px) {
-    #usefullButtons {
-      width: 35%;
-    }
-    #buildButton {
-      width: 65%;
-    }
   .categoryChangeButtons {
     width: 100px;
   }
+}
+
+@media screen and (max-width: 325px) {
+  #usefullButtons {
+    width: 40%;
+  }
+  #buildButton {
+    width: 60%;
+  }
+  .categoryChangeButtons {
+      width: 90px;
+  }
+}
+
+@media screen and (max-width: 280px){
+  .categoryChangeButtons{
+    width: 75px;
+  }
+  #bottom p {
+    width: 50%;
+  }
+  #bottom {
+    height: 150px;
+    width: 100%;
+  }
+}
+
+@media screen and (max-width: 250px){
+  #logo, form {
+    width: 100%;
+  }
+  nav {
+    height: 150px;
+  }
+  #upper {
+    flex-direction: column;
+    height: 150px;
+  }
+  #upper button {
+    width: 100%;
+    height: 50px;
+  }
+  nav{
+    height: 300px;
   }
 
-  @media screen and (max-width: 325px) {
-    #usefullButtons {
-      width: 40%;
-    }
-    #buildButton {
-      width: 60%;
-    }
-    .categoryChangeButtons {
-        width: 90px;
-    }
-  }
+}
 
-  @media screen and (max-width: 280px){
-    .categoryChangeButtons{
-      width: 75px;
+@media screen and (prefers-color-scheme: dark){
+    main{
+      background-color: black;
     }
-    #bottom p {
-      width: 50%;
+    input::placeholder {
+      color: #D400FF;
     }
-    #bottom {
-      height: 150px;
-      width: 100%;
+    input:focus::placeholder {
+      color: black;
     }
-  }
-
-  @media screen and (max-width: 250px){
-    #logo, form {
-      width: 100%;
-    }
-    nav {
-      height: 150px;
-    }
-    #upper {
-      flex-direction: column;
-      height: 150px;
-    }
-    #upper button {
-      width: 100%;
-      height: 50px;
-    }
-    nav{
-      height: 300px;
+    .categoryChangeButtons.active, input:focus {
+      background:#D400FF;
+      color: black;
+      outline: none;
     }
 
-  }
+    button, input {
+      border-color: #D400FF !important;
+      color: #D400FF !important;
+      background: black !important;
+    }
 
+    p {
+      color: #D400FF;
+    }
+    p:hover {
+      animation: animation2 infinite 1s ease-in-out alternate;
+    }
+    .cart {
+      content: url('/images/dark-theme/koszyk_borowkowy.png');
+    }
+    .wish {
+      content: url('/images/dark-theme/lista_borowkowa.png');
+    }
+    .cart.active {
+      content: url('/images/dark-theme/koszyk_czarny.png');
+      background-color: #D400FF;
+    }
+    .wish.active {
+      content: url('/images/dark-theme/lista_czarna.png');
+      background-color: #D400FF;
+    }
+    .search {
+      content: url('/images/dark-theme/lupa_borowkowa.png');
+    }
+    .search.active {
+      content: url('/images/dark-theme/lupa_czarna.png');
+    }
 
-  @media screen and (prefers-color-scheme: dark){
-      main{
-        background-color: black;
-      }
-      input::placeholder {
-        color: #D400FF;
-      }
-      input:focus::placeholder {
-        color: black;
-      }
-      .categoryChangeButtons.active, input:focus {
-        background:#D400FF;
-        color: black;
-        outline: none;
-      }
-
-      button, input {
-        border-color: #D400FF !important;
-        color: #D400FF !important;
-        background: black !important;
-      }
-
-      p {
-        color: #D400FF;
-      }
-      p:hover {
-        animation: animation2 infinite 1s ease-in-out alternate;
-      }
-      .cart {
-        content: url('/images/dark-theme/koszyk_borowkowy.png');
-      }
-      .wish {
-        content: url('/images/dark-theme/lista_borowkowa.png');
-      }
-      .cart.active {
-        content: url('/images/dark-theme/koszyk_czarny.png');
-        background-color: #D400FF;
-      }
-      .wish.active {
-        content: url('/images/dark-theme/lista_czarna.png');
-        background-color: #D400FF;
-      }
-      .search {
-        content: url('/images/dark-theme/lupa_borowkowa.png');
-      }
-      .search.active {
-        content: url('/images/dark-theme/lupa_czarna.png');
-      }
-  }
+    .user .logged {
+      content: url("/images/dark-theme/user_borowkowy.png");
+    }
+    .user .regist {
+      content: url("/images/dark-theme/zarejestruj_borowkowy.png");
+    }
+    .user.active .logged {
+        content: url("/images/dark-theme/user_czarny.png");
+    }
+    .user.active .regist {
+        content: url("/images/dark-theme/zarejestruj_czarny.png");
+    }
+}
 
 @keyframes animation2 {
     from {

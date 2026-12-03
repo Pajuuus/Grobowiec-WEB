@@ -1,5 +1,6 @@
 * {
     text-align: center;
+    color: #704214;
 }
 
 img {
@@ -17,7 +18,7 @@ img {
     width: 300px;
     margin: 0 10px 10px;
     padding: 0 10px 10px;
-    border: 2px black solid;
+    border: 2px #f5eabc solid;
     border-radius: 10px;
 }
 
@@ -30,7 +31,7 @@ img {
 }
 
 #p {
-    margin: -60px 0 40px 0;
+    margin-top: -60px;
     color: white;
     mix-blend-mode: difference;
 }
@@ -38,6 +39,24 @@ img {
 b {
     color: red;
     animation: sale 1s infinite alternate-reverse ease-in-out;
+}
+
+.fg {
+  background: #f5eabc;
+}
+
+#ddiv {
+  padding-bottom: 12px;
+}
+
+.bg {
+  padding-top: 15px;
+  background: #704214;
+}
+
+#h2 {
+  color: #f5eabc;
+  background: #704214;
 }
 
 @keyframes sale {
