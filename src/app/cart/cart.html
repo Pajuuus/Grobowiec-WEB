@@ -1,7 +1,7 @@
 <main>
   <aside>
     @for (prod of get_products(); track prod) {
-      <div id="product">
+      <div class="product">
         <img class="prod_img" [src]="get_product(prod.id).image" (click)="open_viewer(prod.id)">
         <div id="desc">
           <p> {{ get_product(prod.id).name }}</p>

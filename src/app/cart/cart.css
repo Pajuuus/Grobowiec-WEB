@@ -12,7 +12,7 @@ main {
     border-radius: 10px;
 }
 
-#product {
+.product {
     background-color: #f2e3a6;
     display: flex;
     justify-content: space-between;
@@ -50,4 +50,41 @@ button {
     background-color: #f2e3a6;
     color: #704214;
     font-size: 50px;
+}
+
+@media screen and (max-width: 1000px) {
+    .product {
+        width: 70%;
+    }
+}
+
+@media screen and (max-width: 690px) {
+    .product {
+        width: 90%;
+    }
+}
+
+@media screen and (max-width: 550px) {
+    main {
+        flex-direction: column;
+    }
+    article {
+        margin-top: 10px;
+    }
+
+    button {
+        margin-top: 10px;
+        width: 90%;
+    }
+}
+
+@media screen and (max-width: 400px) {
+    .prod_img {
+        width: 35%
+    }
+
+    .product {
+        flex-direction: column;
+    }
+
 }
