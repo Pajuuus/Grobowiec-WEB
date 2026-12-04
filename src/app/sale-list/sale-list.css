@@ -57,6 +57,7 @@ b {
 #h2 {
   color: #f5eabc;
   background: #704214;
+  padding: 10px;
 }
 
 @keyframes sale {
@@ -71,6 +72,6 @@ b {
 
 @media screen and (max-width: 300px) {
     #p {
-        margin: -160px 0 130px 0;
+        margin: -160px 0 55px 0;
     }
 }
